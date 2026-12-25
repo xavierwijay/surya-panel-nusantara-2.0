@@ -1,12 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../data/site";
 
 const title = "404 - Halaman Tidak Ditemukan";
 const description = "Maaf, halaman yang Anda cari tidak ditemukan.";
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout noindex title={title} description={description}>
   <div class="min-h-screen flex items-center justify-center bg-spn-dark text-white px-6">
     <div class="text-center max-w-lg" data-aos="fade-up">
       <h1 class="text-9xl font-display font-bold text-spn-gold mb-4">404</h1>
