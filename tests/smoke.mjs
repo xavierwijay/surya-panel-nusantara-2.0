@@ -13,12 +13,20 @@ test("every preview page opts out of indexing and omits sitemap discovery", () =
     assert.match(html, /<meta name="robots" content="noindex, nofollow"/, file);
     assert.doesNotMatch(html, /content="index, follow"/, file);
   }
-  assert.equal(files.some((name) => /^sitemap.*\.xml$/.test(name)), false);
+  assert.equal(
+    files.some((name) => /^sitemap.*\.xml$/.test(name)),
+    false,
+  );
   assert.doesNotMatch(read("robots.txt"), /sitemap:|disallow:\s*\//i);
 });
 
 test("original routes, canonical origin and contact path survive the build", () => {
-  for (const path of ["index.html", "company-profile/index.html", "portfolio/index.html", "404.html"]) {
+  for (const path of [
+    "index.html",
+    "company-profile/index.html",
+    "portfolio/index.html",
+    "404.html",
+  ]) {
     const html = read(path);
     assert.match(html, /<html lang="id"/);
     assert.match(html, /<h1[ >]/);
@@ -35,10 +43,15 @@ test("original routes, canonical origin and contact path survive the build", () 
 
 test("bundles, project images and local media references resolve", () => {
   for (const ext of ["js", "css", "webp"]) {
-    assert.ok(files.some((name) => name.endsWith("." + ext)), ext);
+    assert.ok(
+      files.some((name) => name.endsWith("." + ext)),
+      ext,
+    );
   }
   for (const path of files.filter((name) => name.endsWith(".html"))) {
-    for (const [, url] of read(path).matchAll(/(?:src|href)="(\/(?:_astro\/[^"]+|[^"]+\.(?:png|svg)))"/g)) {
+    for (const [, url] of read(path).matchAll(
+      /(?:src|href)="(\/(?:_astro\/[^"]+|[^"]+\.(?:png|svg)))"/g,
+    )) {
       assert.ok(statSync(join("dist", url)).size > 0, url);
     }
   }

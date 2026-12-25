@@ -1,19 +1,19 @@
-import type { ImageMetadata } from 'astro';
+import type { ImageMetadata } from "astro";
 
-import intfarm1 from '../assets/projects/intergrated-farm/intfarm-1.jpeg';
-import intfarm2 from '../assets/projects/intergrated-farm/intfarm-2.jpg';
-import intfarm3 from '../assets/projects/intergrated-farm/intfarm-3.jpg';
+import intfarm1 from "../assets/projects/intergrated-farm/intfarm-1.jpeg";
+import intfarm2 from "../assets/projects/intergrated-farm/intfarm-2.jpg";
+import intfarm3 from "../assets/projects/intergrated-farm/intfarm-3.jpg";
 
-import pjuts1 from '../assets/projects/pjuts/pjuts-1.jpg';
-import pjuts2 from '../assets/projects/pjuts/pjuts-2.jpg';
+import pjuts1 from "../assets/projects/pjuts/pjuts-1.jpg";
+import pjuts2 from "../assets/projects/pjuts/pjuts-2.jpg";
 
-import ziyad1 from '../assets/projects/pt-ziyad/ziyad-1.jpg';
-import ziyad2 from '../assets/projects/pt-ziyad/ziyad-2.jpg';
-import ziyad3 from '../assets/projects/pt-ziyad/ziyad-3.jpg';
+import ziyad1 from "../assets/projects/pt-ziyad/ziyad-1.jpg";
+import ziyad2 from "../assets/projects/pt-ziyad/ziyad-2.jpg";
+import ziyad3 from "../assets/projects/pt-ziyad/ziyad-3.jpg";
 
-import resto1 from '../assets/projects/resto-aperto/resto-1.jpg';
-import resto2 from '../assets/projects/resto-aperto/resto-2.jpg';
-import resto3 from '../assets/projects/resto-aperto/resto-3.jpg';
+import resto1 from "../assets/projects/resto-aperto/resto-1.jpg";
+import resto2 from "../assets/projects/resto-aperto/resto-2.jpg";
+import resto3 from "../assets/projects/resto-aperto/resto-3.jpg";
 
 export interface Project {
   title: string;
@@ -33,7 +33,8 @@ export const PROJECTS: Project[] = [
     location: "JAWA TENGAH",
     image: intfarm1,
     images: [intfarm1, intfarm2, intfarm3],
-    description: "Sistem irigasi dan kelistrikan tenaga surya untuk pertanian terpadu (Integrated Farming).",
+    description:
+      "Sistem irigasi dan kelistrikan tenaga surya untuk pertanian terpadu (Integrated Farming).",
     capacity: "Hybrid System",
     year: "2024",
     type: "Agricultural Solar",
@@ -44,7 +45,8 @@ export const PROJECTS: Project[] = [
     location: "SOLO",
     image: ziyad2,
     images: [ziyad1, ziyad2, ziyad3],
-    description: "Instalasi PLTS atap untuk efisiensi energi operasional kantor dan percetakan PT Ziyad.",
+    description:
+      "Instalasi PLTS atap untuk efisiensi energi operasional kantor dan percetakan PT Ziyad.",
     capacity: "Commercial On-Grid",
     year: "2023",
     type: "Commercial",

@@ -52,20 +52,16 @@ function initCounters() {
         }
       });
     },
-    { threshold: 0.5 }
+    { threshold: 0.5 },
   );
 
   observer.observe(statsSection);
 }
 
 function initMobileMenu() {
-  const btn = document.getElementById(
-    "mobile-menu-btn"
-  ) as HTMLButtonElement | null;
+  const btn = document.getElementById("mobile-menu-btn") as HTMLButtonElement | null;
   const menu = document.getElementById("mobile-menu") as HTMLElement | null;
-  const backdrop = document.getElementById(
-    "mobile-backdrop"
-  ) as HTMLElement | null;
+  const backdrop = document.getElementById("mobile-backdrop") as HTMLElement | null;
   const links = document.querySelectorAll<HTMLElement>(".mobile-link");
 
   if (!btn || !menu) return;
@@ -105,9 +101,7 @@ function initMobileMenu() {
 
   btn.addEventListener("click", toggleMenu);
   backdrop?.addEventListener("click", () => isOpen && setOpen(false));
-  links.forEach((link) =>
-    link.addEventListener("click", () => isOpen && setOpen(false))
-  );
+  links.forEach((link) => link.addEventListener("click", () => isOpen && setOpen(false)));
 
   // initial state
   btn.innerHTML = iconHamburger;
@@ -115,12 +109,8 @@ function initMobileMenu() {
 }
 
 function initDesktopNavbarScroll() {
-  const desktopNav = document.getElementById(
-    "desktop-navbar"
-  ) as HTMLElement | null;
-  const desktopLogo = document.getElementById(
-    "desktop-brand-logo"
-  ) as HTMLElement | null;
+  const desktopNav = document.getElementById("desktop-navbar") as HTMLElement | null;
+  const desktopLogo = document.getElementById("desktop-brand-logo") as HTMLElement | null;
   if (!desktopNav) return;
 
   let lastScrollTop = 0;

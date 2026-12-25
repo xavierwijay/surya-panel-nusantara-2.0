@@ -45,25 +45,28 @@ const socialImageURL = new URL(ASSETS.logoWide, Astro.url);
     <meta property="twitter:image" content={socialImageURL} />
 
     <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json" is:inline set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": SITE.name,
-      "image": socialImageURL,
-      "description": description,
-      "url": canonicalURL,
-      "telephone": SITE.phoneDisplay,
-      "email": SITE.email,
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Jl. Porong No.17, Pucangsawit, Kec. Jebres",
-        "addressLocality": "Kota Surakarta",
-        "addressRegion": "Jawa Tengah",
-        "postalCode": "57125",
-        "addressCountry": "ID"
-      }
-    })} />
-
+    <script
+      type="application/ld+json"
+      is:inline
+      set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        name: SITE.name,
+        image: socialImageURL,
+        description: description,
+        url: canonicalURL,
+        telephone: SITE.phoneDisplay,
+        email: SITE.email,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Jl. Porong No.17, Pucangsawit, Kec. Jebres",
+          addressLocality: "Kota Surakarta",
+          addressRegion: "Jawa Tengah",
+          postalCode: "57125",
+          addressCountry: "ID",
+        },
+      })}
+    />
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

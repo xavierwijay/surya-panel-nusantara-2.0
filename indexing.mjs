@@ -2,8 +2,9 @@ export const productionOrigin = "https://www.panelsuryasolo.com";
 
 // A release requires an explicit opt-in. NODE_ENV also equals production on preview builds.
 export function publicationEnabled(environment) {
-  return environment.VERCEL_ENV === "production" &&
-    environment.SPN_INDEXABLE_ORIGIN === productionOrigin;
+  return (
+    environment.VERCEL_ENV === "production" && environment.SPN_INDEXABLE_ORIGIN === productionOrigin
+  );
 }
 
 export function includeInSitemap(url) {

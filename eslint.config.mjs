@@ -6,8 +6,12 @@ import { defineConfig } from "eslint/config";
 
 export default defineConfig(
   { ignores: ["dist/**", ".astro/**"] },
-  { files: ["**/*.mjs"], extends: [js.configs.recommended], languageOptions: { globals: globals.node } },
+  {
+    files: ["**/*.mjs"],
+    extends: [js.configs.recommended],
+    languageOptions: { globals: globals.node },
+  },
   { files: ["**/*.ts"], extends: [js.configs.recommended, ts.configs.recommended] },
   ...astro.configs.recommended,
-  { files: ["**/*.astro"], languageOptions: {parserOptions:{parser:ts.parser}} },
+  { files: ["**/*.astro"], languageOptions: { parserOptions: { parser: ts.parser } } },
 );
