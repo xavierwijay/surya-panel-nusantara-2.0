@@ -164,9 +164,9 @@ const description = "Lihat proyek unggulan kami di seluruh Indonesia. Instalasi 
 
             const cards = document.querySelectorAll('.project-card');
             
-            cards.forEach((card, index) => {
+            cards.forEach((card) => {
                 // Click interaction (Toggles Details)
-                card.addEventListener('click', (e) => {
+                card.addEventListener('click', () => {
                     // Toggle 'active' class
                     const wasActive = card.classList.contains('active');
                     

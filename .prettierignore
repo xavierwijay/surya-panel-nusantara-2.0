@@ -1,0 +1,6 @@
+.astro
+dist
+package-lock.json
+public
+# Historical prose and the source inventory retain their authored table layouts.
+*.md
