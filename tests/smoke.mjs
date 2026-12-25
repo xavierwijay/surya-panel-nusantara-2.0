@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync, statSync } from "node:fs";
-import { join } from "node:path";
+import { join, parse } from "node:path";
 import test from "node:test";
 import { productionOrigin } from "../indexing.mjs";
 
@@ -56,9 +56,11 @@ test("bundles, project images and local media references resolve", () => {
     }
   }
   const portfolio = read("portfolio/index.html");
-  for (const folder of readdirSync("src/assets/projects")) {
-    for (const photo of readdirSync(join("src/assets/projects", folder))) {
-      assert.ok(portfolio.includes("/_astro/" + photo.split(".")[0] + "."), photo);
-    }
+  const photos = readdirSync("src/assets/projects", { recursive: true }).filter((file) =>
+    /\.jpe?g$/i.test(file),
+  );
+  assert.ok(photos.length >= 11, "preserve all original project images");
+  for (const photo of photos) {
+    assert.ok(portfolio.includes("/_astro/" + parse(photo).name + "."), photo);
   }
 });
