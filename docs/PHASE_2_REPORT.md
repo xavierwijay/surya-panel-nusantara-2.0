@@ -79,3 +79,15 @@ The GitHub workflow was configured for destination PRs to main and pushes to mai
 Noindex is not access control. Keep the build private. [Google's guidance](https://developers.google.com/search/docs/crawling-indexing/block-indexing) requires crawler access to read noindex. Development and preview HTML opt out by default, robots allows retrieval and omits the sitemap. Custom host response headers and deployment protection need verification when a separate preview exists. Never reuse an indexable release artifact for previews.
 
 No client evidence was supplied. All [nine validation items](CLIENT_VALIDATION_REGISTER.md) remain open, including legacy claims, project capacities, canonical DNS and financial data. The historical pages still contain unverified copy. Do not publish them. No Phase 3 work or deployment is authorized by this PR.
+
+## Hosted CI investigation · 25 December 2026
+
+[Run 51775794320](https://github.com/xavierwijay/surya-panel-nusantara-2.0/actions/runs/51775794320) failed on PR #2 at `8eff1ec1f3e7006323ad26b6ce1085f5286b13dd`. GitHub's [validate job 160063498830](https://github.com/xavierwijay/surya-panel-nusantara-2.0/actions/runs/51775794320/job/160063498830) had no assigned runner and zero steps. No execution log was available. The check annotation was explicit:
+
+> The job was not started because your account is locked due to a billing issue.
+
+GitHub created the workflow run. The failure occurred before runner allocation. There was no reported workflow syntax error. Checkout, Node setup, installation, formatting, lint, type checking, unit tests, build, smoke checks and audit all remained unexecuted on that runner.
+
+**Resolution required.** The account owner must clear the GitHub billing lock. No repository change can remove it. Keep the existing workflow and every validation threshold intact. After clearance, rerun the [latest Site checks run on this branch](https://github.com/xavierwijay/surya-panel-nusantara-2.0/actions/workflows/ci.yml?query=branch%3Afeature%2Fphase-2-modernization) and verify success against the current [PR #2 head](https://github.com/xavierwijay/surya-panel-nusantara-2.0/pull/2/checks). Local results alone do not satisfy the hosted review condition.
+
+Local recheck on Node 24.24.0 and npm 11.21.3 passed `npm ci` and `npm run validate` (format, lint, type check, two unit tests, five-page build and three smoke tests). The macOS fsevents warning persisted. Full and production-only audits each reported the existing two high and three moderate findings, with no critical findings. The critical gate passed. V01–V09 remain open.
