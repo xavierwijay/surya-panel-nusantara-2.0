@@ -12,3 +12,7 @@
 - Integrated discovery documentation and added the client validation register.
 - Recorded clean installs, builds, local checks, dependency warnings and deployment isolation in the [migration report](docs/PHASE_1_REPORT.md).
 - Awaiting stakeholder review. No deployment, main branch integration or Phase 2 changes.
+
+## 25 December 2026 · Phase 1 accepted
+
+[PR #1](https://github.com/xavierwijay/surya-panel-nusantara-2.0/pull/1) merged into destination main as `c9bc4bc28e1496388145aec6c14419626ea5eccd`. Both original histories remain reachable. The original master and its production deployment were unchanged.

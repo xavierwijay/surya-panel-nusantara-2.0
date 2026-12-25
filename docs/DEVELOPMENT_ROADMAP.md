@@ -38,3 +38,7 @@ Start each later branch from reviewed destination main. Keep each merge independ
 ## Progress · 25 December 2026
 
 Phase 0 approved. Phase 1 executed on migration/preserve-history and held for review. See the [baseline report](PHASE_1_REPORT.md). After approval, retain both histories with a merge commit. Do not squash or rebase this PR. Phase 2 remains pending. First evaluate dependency advisories, compiler compatibility and the current stable Astro options. No major upgrade is predetermined.
+
+## Phase 1 closed · 25 December 2026
+
+PR #1 was approved and merged using a merge commit, `c9bc4bc28e1496388145aec6c14419626ea5eccd`. Parents were the approved main tip b0acd1e and migration head 311c3c2. The resulting 56-commit history includes source master 901738e. Phase 2 started from that merge on `feature/phase-2-modernization`.
