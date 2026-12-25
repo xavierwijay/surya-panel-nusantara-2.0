@@ -15,3 +15,7 @@ Opened 25 December 2026. All entries are **open**. The historical source remains
 | V09 | Logo, public name and legal name vary. Contact and photo rights need confirmation | SPN owner to verify identity, WhatsApp control, address, social accounts, image rights and project permissions | Preserve originals. Do not infer approval from repository visibility. |
 
 Follow [source requirements](DATA_SOURCES.md). Record the decision, reviewer, date, evidence reference, applicable scope and expiry for each item before clearing it. Keep confidential records and client approvals outside this public repository. Reopen items when evidence expires or changes.
+
+## Phase 2 review · 25 December 2026
+
+V01–V09 remain open. No client evidence was added or values inferred. No new marketing content was created. The migration copy still includes unverified statements. Keep it private and withhold these statements from public output until each corresponding item is verified. Noindex does not prevent direct access.

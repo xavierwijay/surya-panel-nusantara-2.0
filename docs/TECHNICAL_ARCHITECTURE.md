@@ -1,5 +1,7 @@
 # Proposed technical architecture
 
+> **25 December 2026 · Phase 2 review.** The [implementation and local results](PHASE_2_REPORT.md) supersede the earlier baseline and candidate versions below. PR #1 is merged. Modernization awaits its own review.
+
 [Review guide](../README.md) · Compatibility snapshot, 24 December 2026
 
 ## Baseline and candidate stack

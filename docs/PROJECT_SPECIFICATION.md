@@ -1,5 +1,7 @@
 # Project specification · Review draft
 
+> **25 December 2026 · Phase 2 review.** The [implementation and local results](PHASE_2_REPORT.md) supersede the earlier baseline and candidate versions below. PR #1 is merged. Modernization awaits its own review.
+
 [Review guide](../README.md) · Primary language Bahasa Indonesia · Static company site
 
 ## Purpose and boundaries
