@@ -42,3 +42,7 @@ Phase 0 approved. Phase 1 executed on migration/preserve-history and held for re
 ## Phase 1 closed · 25 December 2026
 
 PR #1 was approved and merged using a merge commit, `c9bc4bc28e1496388145aec6c14419626ea5eccd`. Parents were the approved main tip b0acd1e and migration head 311c3c2. The resulting 56-commit history includes source master 901738e. Phase 2 started from that merge on `feature/phase-2-modernization`.
+
+## Phase 2 review · 25 December 2026
+
+The [modernization report](PHASE_2_REPORT.md) records completed local checks, staged compatibility tests and five remaining audit findings. Review hosted CI, the SVG dependency exposure, the release guard and the tooling baseline. Collection work stays with future content features. Stop for explicit approval before integration or Phase 3.

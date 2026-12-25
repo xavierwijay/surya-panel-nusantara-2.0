@@ -36,3 +36,10 @@ For each decision append the actual decision date, approver, evidence reference,
 Stakeholder approved Phase 0 and D01 for migration only. D02 checks found no connected destination deployment in the inspected GitHub and Vercel scope. Preserve both roots and the destination README. Leave main unchanged until separate approval. Astro remains the framework. D03 is open and no major version is mandated.
 
 The [validation register](CLIENT_VALIDATION_REGISTER.md) records open decisions on V01 founding years 2017/2020, V02 statistics, V03 testimonials, V04 100% savings, V05 3–5 year payback, V06 mislabeled capacity, V07 canonical DNS, V08 missing financial inputs and V09 identity and permissions. Preserve source wording in this historical baseline only. Withhold unsupported claims from subsequent public-facing work until verified. No replacements inferred.
+
+## Phase 2 · 25 December 2026
+
+- D01 closed by the approved merge of PR #1. D03 proposed for review after successful staged builds. Adopt Astro 7.5.3 for its patched image pipeline, retain Tailwind 4 and AOS, and use TypeScript 6 within checker peer constraints.
+- D12 open for engineering and stakeholder review. Two high and three moderate transitive audit entries remain. Reject the proposed framework downgrade. Review the current critical-only CI failure threshold and require re-evaluation before release.
+- D13 proposed. Default to non-indexable output. Never infer release approval from an optimized build. Require a production environment and matching explicit origin. Do not set the release opt-in during development.
+- D04–D11 remain pending. See [evidence](PHASE_2_REPORT.md) and the [validation register](CLIENT_VALIDATION_REGISTER.md).

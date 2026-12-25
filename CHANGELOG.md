@@ -16,3 +16,9 @@
 ## 25 December 2026 · Phase 1 accepted
 
 [PR #1](https://github.com/xavierwijay/surya-panel-nusantara-2.0/pull/1) merged into destination main as `c9bc4bc28e1496388145aec6c14419626ea5eccd`. Both original histories remain reachable. The original master and its production deployment were unchanged.
+
+## 25 December 2026 · Phase 2 proposed
+
+- Staged Astro upgrades through 5.18.2, 6.4.8 and 7.5.3. Kept Tailwind 4, the sitemap integration and existing AOS behavior.
+- Added versioned tooling, strict type checks, lint, formatting, unit and static smoke tests and read-only GitHub Actions checks.
+- Defaulted builds to noindex and withheld preview sitemaps. Preserved the production origin. See [verification and residual risks](docs/PHASE_2_REPORT.md).

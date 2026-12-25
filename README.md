@@ -1,16 +1,24 @@
 # surya-panel-nusantara-2.0
 revitalisasi
 
-## Phase 1 · Migration review
+## Phase 2 · Engineering review
 
-This branch preserves the original Astro site for local comparison. It includes historical claims under review and must stay unpublished. Merge only after stakeholder approval, using a merge commit to keep both histories.
+[PR #1](https://github.com/xavierwijay/surya-panel-nusantara-2.0/pull/1) is merged. The modernization branch requires separate review. Keep historical content private while the validation register remains open.
 
-### Local baseline
+### Local setup
 
-Use Node 24.22.1 and npm 11.19.1 on macOS arm64 to reproduce the recorded environment. Run `npm ci`, then `npm run build` and `npm run preview -- --host 127.0.0.1`. Use the local URL printed by Astro. The empty /projects output is a known legacy defect.
+Use Node 24.24.0 and npm 11.21.3. With nvm, run `nvm install` and `nvm use` from this folder. Install with `npm ci`, then run `npm run validate`. Start development with `npm run dev` or serve the built output with `npm run preview`. Keep these servers on loopback.
+
+- `npm run format` writes code formatting. `npm run format:check` verifies it.
+- `npm run lint`, `npm run check` and `npm test` check lint, Astro types and unit behavior.
+- `npm run build` generates static output. `npm run smoke` checks a default non-indexable build.
+- `npm audit` and `npm audit --omit=dev` report outstanding advisories. Review the [risk assessment](docs/PHASE_2_REPORT.md) before changing dependency versions.
+
+Ordinary builds, including preview builds, default to noindex. Production sitemap generation requires both the production Vercel environment and an explicit matching SPN_INDEXABLE_ORIGIN. Leave the latter unset. No public release is approved. The legacy /projects route remains visually empty pending the redirect milestone.
 
 ### Review documents
 
+- [Phase 2 checks and dependency assessment](docs/PHASE_2_REPORT.md)
 - [Migration evidence and baseline](docs/PHASE_1_REPORT.md)
 - [Client validation register](docs/CLIENT_VALIDATION_REGISTER.md) and [decisions](docs/DECISION_LOG.md)
 - [Project specification](docs/PROJECT_SPECIFICATION.md), [milestones](docs/DEVELOPMENT_ROADMAP.md) and [testing](docs/TESTING_STRATEGY.md)
